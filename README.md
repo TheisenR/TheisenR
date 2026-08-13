@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Theisen Reddy 👋
 
-<!--
-**TheisenR/TheisenR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring **Software Developer and Cloud Engineer** passionate about building applications, exploring new technologies, and developing solutions that combine software, cloud infrastructure, and AI.
 
-Here are some ideas to get you started:
+💻 I enjoy developing **web applications and backend systems**, with experience across languages and technologies including **Python, Java, JavaScript, PHP, C++, React, Node.js, Flask, and TensorFlow**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+☁️ I'm particularly interested in **cloud engineering, scalable applications, DevOps, and AI/ML**. I've worked with **AWS, MySQL, MongoDB, Render, Railway, Apache, and XAMPP**, while building database-driven and cloud-ready applications.
+
+🚀 My goal is to grow into a **Software Developer / Cloud Engineer** by continuously building real-world projects, strengthening my development skills, and gaining deeper experience with cloud infrastructure and modern software technologies.
+
+### 🛠️ Technologies
+
+**Languages**
+`Python` `JavaScript` `Java` `PHP` `C++` `HTML` `CSS`
+
+**Frameworks & Platforms**
+`React` `Node.js` `Flask` `Meteor` `TensorFlow`
+
+**Cloud & Databases**
+`AWS` `MySQL` `MongoDB` `Render` `Railway`
+
+**APIs & Development**
+`REST APIs` `Database Integration` `Authentication` `Web Services`
+
+**Tools & Infrastructure**
+`Git` `VS Code` `Apache` `XAMPP` `Windows Server` `DNS` `TCP/IP`
+
+**Interests**
+`Software Development` `Cloud Engineering` `AI/ML` `Backend Development` `DevOps`
+
+> *Always learning. Always building. Working toward becoming a better software developer and cloud engineer.*
+
