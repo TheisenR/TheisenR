@@ -30,3 +30,9 @@ I'm an aspiring **Software Developer and Cloud Engineer** passionate about build
 
 > *Always learning. Always building. Working toward becoming a better software developer and cloud engineer.*
 
+Portfolio:
+https://theisenr.github.io/Portfolio-Website/
+
+LinkedIn:
+https://www.linkedin.com/in/theisen-r/
+
