@@ -1,14 +1,14 @@
-# Hi, I'm Theisen Reddy 👋
+# Hi, I'm Theisen Reddy 
 
 I'm an aspiring **Software Developer and Cloud Engineer** passionate about building applications, exploring new technologies, and developing solutions that combine software, cloud infrastructure, and AI.
 
-💻 I enjoy developing **web applications and backend systems**, with experience across languages and technologies including **Python, Java, JavaScript, PHP, C++, React, Node.js, Flask, and TensorFlow**.
+I enjoy developing **web applications and backend systems**, with experience across languages and technologies including **Python, Java, JavaScript, PHP, C++, React, Node.js, Flask, and TensorFlow**.
 
-☁️ I'm particularly interested in **cloud engineering, scalable applications, DevOps, and AI/ML**. I've worked with **AWS, MySQL, MongoDB, Render, Railway, Apache, and XAMPP**, while building database-driven and cloud-ready applications.
+I'm particularly interested in **cloud engineering, scalable applications, DevOps, and AI/ML**. I've worked with **AWS, MySQL, MongoDB, Render, Railway, Apache, and XAMPP**, while building database-driven and cloud-ready applications.
 
-🚀 My goal is to grow into a **Software Developer / Cloud Engineer** by continuously building real-world projects, strengthening my development skills, and gaining deeper experience with cloud infrastructure and modern software technologies.
+My goal is to grow into a **Software Developer / Cloud Engineer** by continuously building real-world projects, strengthening my development skills, and gaining deeper experience with cloud infrastructure and modern software technologies.
 
-### 🛠️ Technologies
+### Technologies
 
 **Languages**
 `Python` `JavaScript` `Java` `PHP` `C++` `HTML` `CSS`
@@ -28,11 +28,9 @@ I'm an aspiring **Software Developer and Cloud Engineer** passionate about build
 **Interests**
 `Software Development` `Cloud Engineering` `AI/ML` `Backend Development` `DevOps`
 
-> *Always learning. Always building. Working toward becoming a better software developer and cloud engineer.*
-
 Portfolio:
 https://theisenr.github.io/Portfolio-Website/
 
 LinkedIn:
-https://www.linkedin.com/in/theisen-r/
+https://www.linkedin.com/in/theisenreddy/
 
