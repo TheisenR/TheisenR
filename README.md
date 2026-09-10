@@ -9,4 +9,5 @@ I'm an aspiring **Software Developer & Cloud Engineer** focused on building web 
 I’m passionate about building real-world projects and continuously expanding my skills in modern software and cloud technologies.
 
 **Portfolio:** https://theisenr.github.io/Portfolio-Website/
+
 **LinkedIn:** https://www.linkedin.com/in/theisenreddy/
